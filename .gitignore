@@ -1,0 +1,5 @@
+# Never commit a real router config export — it holds live credentials.
+lastgood.xml
+*config*.xml
+config/
+*.bak
